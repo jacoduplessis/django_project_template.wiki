@@ -1,3 +1,14 @@
+Features
+
+- `django`
+- `celery`
+- `nginx`
+- `ansible` with `systemd`
+- `gitchangelog`
+- `bumpversion`
+- CI via `.gitlab-ci.yml`
+- packaging via `setup.py`
+
 Todo:
 
 * Improve ansible setup
